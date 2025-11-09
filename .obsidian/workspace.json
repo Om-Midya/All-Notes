@@ -1,0 +1,183 @@
+{
+  "main": {
+    "id": "d5fc5bd4f21cec4e",
+    "type": "split",
+    "children": [
+      {
+        "id": "d263192d8cbed3eb",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "615f51400da0c7e7",
+            "type": "leaf",
+            "state": {
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "New tab"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "e06f098121796841",
+    "type": "split",
+    "children": [
+      {
+        "id": "ea7145a79df9576e",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "f53d9b631a825f2e",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "cbd6e22b977fc987",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "ee3496eca7cf41ab",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "d1cce76f0641547c",
+    "type": "split",
+    "children": [
+      {
+        "id": "7b2cd95dca4a35c1",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "84fb4d4580507088",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "c30d8724eb2e519a",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "1ac44179bf0e8b65",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "6b8663924648c5f2",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false,
+      "audio-recorder:Start/stop recording": false
+    }
+  },
+  "active": "f53d9b631a825f2e",
+  "lastOpenFiles": [
+    "Networking/Layer 4 - Transport Layer, Reliability Mechanisms, and Compression – Detailed Notes.md",
+    "Networking/Layer 3 - End-to-End Networking- From Local LAN to the Global Internet.md",
+    "Networking/Layer 1 - Digital Line Encoding- NRZ, Manchester, Self-Clocking, and DC Bias.md",
+    "Networking/Layer 2 - Data Link Layer Framing, Ethernet vs HDLC, and Link Types.md",
+    "().md",
+    "NRZ.md",
+    "Prompts.md",
+    "Networking",
+    "download-ripgrepVQv2Fu/tmp-file",
+    "download-ripgrepVQv2Fu",
+    "Untitled.base",
+    "Devops",
+    "Welcome.md",
+    "Untitled.canvas"
+  ]
+}
