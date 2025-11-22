@@ -4,17 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "d263192d8cbed3eb",
+        "id": "3fe7e5374b6c6c50",
         "type": "tabs",
         "children": [
           {
-            "id": "615f51400da0c7e7",
+            "id": "feeb17b07b2a011f",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "Random/Building a Multi-Threaded TCP Server from Scratch in Java.md",
+                "mode": "source",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "New tab"
+              "title": "Building a Multi-Threaded TCP Server from Scratch in Java"
             }
           }
         ]
@@ -163,11 +167,16 @@
       "audio-recorder:Start/stop recording": false
     }
   },
-  "active": "f53d9b631a825f2e",
+  "active": "feeb17b07b2a011f",
   "lastOpenFiles": [
+    "Random/Building a Multi-Threaded TCP Server from Scratch in Java.md",
+    "Random",
+    "Agentic AI/OpenAi SDK/Context.md",
+    "Networking/Layer 1 - Digital Line Encoding- NRZ, Manchester, Self-Clocking, and DC Bias.md",
+    "Agentic AI/OpenAi SDK",
+    "Agentic AI",
     "Networking/Layer 4 - Transport Layer, Reliability Mechanisms, and Compression – Detailed Notes.md",
     "Networking/Layer 3 - End-to-End Networking- From Local LAN to the Global Internet.md",
-    "Networking/Layer 1 - Digital Line Encoding- NRZ, Manchester, Self-Clocking, and DC Bias.md",
     "Networking/Layer 2 - Data Link Layer Framing, Ethernet vs HDLC, and Link Types.md",
     "().md",
     "NRZ.md",
